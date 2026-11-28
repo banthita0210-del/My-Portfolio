@@ -232,6 +232,7 @@ function openResume(student) {
 .gradient-text {
   display: block;
   background: linear-gradient(135deg, #ffffff 20%, #c9a84c 60%, #ffd978 100%);
+  background-clip: text;
   -webkit-background-clip: text;
   -webkit-text-fill-color: transparent;
   filter: drop-shadow(0 0 30px rgba(201, 168, 76, 0.25));
