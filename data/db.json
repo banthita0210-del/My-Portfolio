@@ -1,0 +1,65 @@
+{
+  "students": [
+    {
+      "id": "1",
+      "studentId": "6730200201",
+      "name": "Banthita",
+      "lastname": "Chalerm",
+      "major": "Computer Science",
+      "univer": "Kasetsart University",
+      "school": "Faculty of Science",
+      "image": "ban.jpg"
+    }
+  ],
+  "subjects": [
+    {
+      "id": "1",
+      "code": "01418111",
+      "name": "Introduction to Computer Science",
+      "credit": "3",
+      "grade": "A",
+      "studentId": "1"
+    },
+    {
+      "id": "2",
+      "code": "01418112",
+      "name": "Fundamental Programming Concepts",
+      "credit": "3",
+      "grade": "B+",
+      "studentId": "1"
+    },
+    {
+      "id": "3",
+      "code": "01418214",
+      "name": "Practicum in Software Development",
+      "credit": "3",
+      "grade": "A",
+      "studentId": "1"
+    },
+    {
+      "id": "4",
+      "code": "01418231",
+      "name": "Data Structures",
+      "credit": "3",
+      "grade": "B",
+      "studentId": "1"
+    },
+    {
+      "id": "5",
+      "code": "01418132",
+      "name": "Fundamentals of Computing",
+      "credit": "3",
+      "grade": "B+",
+      "studentId": "1"
+    },
+    {
+      "id": "6",
+      "code": "01418233",
+      "name": "Assembly Language and Computer Architecture",
+      "credit": "3",
+      "grade": "A",
+      "studentId": "1"
+    }
+  ],
+  "$schema": "./node_modules/json-server/schema.json"
+}

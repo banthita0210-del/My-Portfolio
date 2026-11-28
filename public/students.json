@@ -1,0 +1,12 @@
+{
+  "students": [
+    {
+      "id": "1",
+      "name": "Banthita",
+      "lastname": "Chalerm",
+      "major": "Computer Science",
+      "school": "มหาลัยเกษตรศาสตร์",
+      "image": "/Ban.jpg"
+    }
+  ]
+}
